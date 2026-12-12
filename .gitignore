@@ -7,6 +7,7 @@ dist
 .env
 .env.*
 .worktrees
+.omc/
 *.tsbuildinfo
 
 # Cua Driver for computer use, fetched by tools/install/cua-driver.mjs
